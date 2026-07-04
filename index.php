@@ -1,0 +1,15 @@
+<?php
+
+
+chargerDependances();
+
+router();
+
+executerController();
+
+
+
+
+
+
+?>

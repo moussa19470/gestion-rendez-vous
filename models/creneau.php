@@ -1,0 +1,7 @@
+<?php
+
+setLibre();
+
+setReserve();
+
+getStatut();

@@ -1,0 +1,7 @@
+<?php
+
+getId();
+
+getNom();
+
+getAgenda();

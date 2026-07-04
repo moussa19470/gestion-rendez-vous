@@ -1,0 +1,7 @@
+<?php
+
+calculerCreneaux();
+
+ajouterMinutes();
+
+differenceHeures();
